@@ -34,7 +34,7 @@ function WeathercardsMain() {
 
 
   return (
-    <div className="flex flex-col Weather-cards w-65  border-2 border-fuchsia-600 text-2xl text-white absolute mr-5 gap-4.5 right-8 top-43">
+    <div className="flex flex-col Weather-cards w-65   text-2xl text-white absolute mr-5 gap-4.5 right-8 top-43">
       <div className="glassMorphism p-3 pb-1.5 flex flex-col gap-2.5">
         <div className="cards flex gap-1 text-sm tracking-wider items-center pl-1.5 text-white font-medium font-serif">
           <FaLocationDot className="icons" size={16} />
