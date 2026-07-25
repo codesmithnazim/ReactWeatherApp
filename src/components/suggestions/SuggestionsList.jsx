@@ -44,23 +44,21 @@ function SuggestionsList({ query }) {
   }, [query]);
 
   return (
-    (
-      <div className="suggestionsList grid grid-rows-1  w-55.5 p-2 gap-y-1 box-border absolute right-39 rounded-2xl top-17 backdrop-blur-md bg-white/10 text-white/95 z-10">
-        {suggestions.map((suggestion) => {
-          return (
-            <div
-              key={suggestion.id}
-              className="suggestions cursor-pointer"
-              onClick={(e) => {
-                setcity(e, suggestion.name);
-              }}
-            >
-              {suggestion.name}
-            </div>
-          );
-        })}
-      </div>
-    )
+    <div className="suggestionsList grid grid-rows-1  w-55.5 p-2 gap-y-1 box-border absolute right-42 rounded-2xl top-17 backdrop-blur-md bg-white/10 text-white/95 z-10">
+      {suggestions.map((suggestion) => {
+        return (
+          <div
+            key={suggestion.id}
+            className="suggestions cursor-pointer"
+            onClick={(e) => {
+              setcity(e, suggestion.name);
+            }}
+          >
+            {suggestion.name}
+          </div>
+        );
+      })}
+    </div>
   );
 }
 
