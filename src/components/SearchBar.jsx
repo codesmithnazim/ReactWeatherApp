@@ -3,7 +3,7 @@ import { Grid, Search } from "lucide-react";
 import "../App.css";
 import { v4 as uuidv4 } from "uuid";
 import SuggestionsList from "./suggestions/SuggestionsList";
-import { UseCityContext } from "../contexts/weatherContextProvider";
+import { UseCityContext } from "../contexts/WeatherContextProvider";
 
 function SearchBar() {
   // const [classActive, setClassActive] = useState("smallNavbarIcons");

@@ -1,7 +1,7 @@
 import React, { Children, useContext, useEffect, useState } from "react";
 import axios from "axios";
 import TempContext from "./temperatureContext";
-import { UseCityContext } from "./weatherContextProvider";
+import { UseCityContext } from "./WeatherContextProvider";
 
 function temperatureContextProvider({ children }) {
   const [details, setDetails] = useState({});
