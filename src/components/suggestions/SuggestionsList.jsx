@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 // import { ModelSuggestions } from "./ModelSuggestions";
 import axios from "axios";
-import { UseCityContext } from "../../contexts/weatherContextProvider";
+import { UseCityContext } from "../../contexts/WeatherContextProvider";
 
 function SuggestionsList({ query }) {
   const [isvisible, setIsvisible] = useState(true);
