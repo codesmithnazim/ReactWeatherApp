@@ -26,7 +26,7 @@ function SuggestionsList({ query }) {
     if (query.length > 0) {
       const fetchData = async () => {
         const { data } = await axios.get(
-          `https://api.weatherapi.com/v1/search.json?key=3b56079a4522479786550155261707&q=${query}`,
+          `https://api.weatherapi.com/v1/search.json?key=3b56079a4522479786550155261707&q=${query}` ,
         );
         return data;
       };
