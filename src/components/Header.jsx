@@ -10,10 +10,11 @@ function Header() {
 
   function savedCitiesUpdater(e) {
     if (!nearByCities.includes(city)) {
-      let array = [...nearByCities];
-      array.pop();
-      array.unshift(city);
-      setNearByCities(array);
+      // let array = [...nearByCities];
+      // array.pop();
+      // array.unshift(city);
+      nearByCities.pop();
+      setNearByCities([city, ...nearByCities]);//We can do like this as well, but we will have to pop the last element of the array to keep the length of the array 5.
     }
     e.target.parentNode.style.backgroundColor = "rgba(255, 255, 255, 0.5)";
     setTimeout(() => {
