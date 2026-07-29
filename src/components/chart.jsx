@@ -41,7 +41,7 @@ const SimpleAreaChart = () => {
       );
 
       const { forecastday } = data.forecast;
-      console.log("Our five days forecast = ", forecastday);
+      console.log("Our 6 days forecast = ", forecastday);
       let wow = forecastday.map((e) => {
         return {
           day: new Date(e.date).toLocaleDateString("en-US", {
@@ -79,7 +79,7 @@ const SimpleAreaChart = () => {
       margin={{
         top: 20,
         right: 20,
-        left: 30,
+        left: 33,
         bottom: 0,
       }}
       onContextMenu={(_, e) => e.preventDefault()}
